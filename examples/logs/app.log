@@ -1,0 +1,219 @@
+2026-11-13T10:04:00.075+01:00 DEBUG 48211 --- [shop-api] [           main] o.s.web.servlet.DispatcherServlet        : GET "/api/orders?page=0", parameters={masked}
+2026-11-13T10:04:00.152+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.orders.OrderController          : Listing orders page=0 size=20
+2026-11-13T10:04:00.245+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:00.306+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:00.398+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:00.492+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:00.509+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:00.586+01:00 DEBUG 48211 --- [shop-api] [           main] o.s.web.servlet.DispatcherServlet        : GET "/api/orders?page=1", parameters={masked}
+2026-11-13T10:04:00.621+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.orders.OrderController          : Listing orders page=1 size=20
+2026-11-13T10:04:00.713+01:00 DEBUG 48211 --- [shop-api] [           main] o.s.web.servlet.DispatcherServlet        : GET "/api/orders?page=2", parameters={masked}
+2026-11-13T10:04:00.807+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.orders.OrderController          : Listing orders page=2 size=20
+2026-11-13T10:04:00.847+01:00 DEBUG 48211 --- [shop-api] [           main] o.s.web.servlet.DispatcherServlet        : GET "/api/orders?page=3", parameters={masked}
+2026-11-13T10:04:00.878+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.orders.OrderController          : Listing orders page=3 size=20
+2026-11-13T10:04:00.886+01:00 DEBUG 48211 --- [shop-api] [           main] o.s.web.servlet.DispatcherServlet        : GET "/api/orders?page=4", parameters={masked}
+2026-11-13T10:04:00.961+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.orders.OrderController          : Listing orders page=4 size=20
+2026-11-13T10:04:01.022+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:01.113+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:01.126+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:01.171+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:01.192+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:01.243+01:00 DEBUG 48211 --- [shop-api] [           main] o.s.web.servlet.DispatcherServlet        : GET "/api/orders?page=5", parameters={masked}
+2026-11-13T10:04:01.329+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.orders.OrderController          : Listing orders page=5 size=20
+2026-11-13T10:04:01.418+01:00 DEBUG 48211 --- [shop-api] [           main] o.s.web.servlet.DispatcherServlet        : GET "/api/orders?page=6", parameters={masked}
+2026-11-13T10:04:01.498+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.orders.OrderController          : Listing orders page=6 size=20
+2026-11-13T10:04:01.583+01:00 DEBUG 48211 --- [shop-api] [           main] o.s.web.servlet.DispatcherServlet        : GET "/api/orders?page=7", parameters={masked}
+2026-11-13T10:04:01.639+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.orders.OrderController          : Listing orders page=7 size=20
+2026-11-13T10:04:01.699+01:00 DEBUG 48211 --- [shop-api] [           main] o.s.web.servlet.DispatcherServlet        : GET "/api/orders?page=8", parameters={masked}
+2026-11-13T10:04:01.722+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.orders.OrderController          : Listing orders page=8 size=20
+2026-11-13T10:04:01.810+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:01.901+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:01.982+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:02.038+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:02.130+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:02.211+01:00 DEBUG 48211 --- [shop-api] [           main] o.s.web.servlet.DispatcherServlet        : GET "/api/orders?page=9", parameters={masked}
+2026-11-13T10:04:02.278+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.orders.OrderController          : Listing orders page=9 size=20
+2026-11-13T10:04:02.374+01:00 DEBUG 48211 --- [shop-api] [           main] o.s.web.servlet.DispatcherServlet        : GET "/api/orders?page=10", parameters={masked}
+2026-11-13T10:04:02.449+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.orders.OrderController          : Listing orders page=10 size=20
+2026-11-13T10:04:02.462+01:00 DEBUG 48211 --- [shop-api] [           main] o.s.web.servlet.DispatcherServlet        : GET "/api/orders?page=11", parameters={masked}
+2026-11-13T10:04:02.541+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.orders.OrderController          : Listing orders page=11 size=20
+2026-11-13T10:04:02.594+01:00 DEBUG 48211 --- [shop-api] [           main] o.s.web.servlet.DispatcherServlet        : GET "/api/orders?page=12", parameters={masked}
+2026-11-13T10:04:02.610+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.orders.OrderController          : Listing orders page=12 size=20
+2026-11-13T10:04:02.647+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:02.733+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:02.799+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:02.870+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:02.915+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:02.943+01:00 DEBUG 48211 --- [shop-api] [           main] o.s.web.servlet.DispatcherServlet        : GET "/api/orders?page=13", parameters={masked}
+2026-11-13T10:04:02.975+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.orders.OrderController          : Listing orders page=13 size=20
+2026-11-13T10:04:03.063+01:00 DEBUG 48211 --- [shop-api] [           main] o.s.web.servlet.DispatcherServlet        : GET "/api/orders?page=14", parameters={masked}
+2026-11-13T10:04:03.126+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.orders.OrderController          : Listing orders page=14 size=20
+2026-11-13T10:04:03.149+01:00 DEBUG 48211 --- [shop-api] [           main] o.s.web.servlet.DispatcherServlet        : GET "/api/orders?page=15", parameters={masked}
+2026-11-13T10:04:03.224+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.orders.OrderController          : Listing orders page=15 size=20
+2026-11-13T10:04:03.249+01:00 DEBUG 48211 --- [shop-api] [           main] o.s.web.servlet.DispatcherServlet        : GET "/api/orders?page=16", parameters={masked}
+2026-11-13T10:04:03.259+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.orders.OrderController          : Listing orders page=16 size=20
+2026-11-13T10:04:03.292+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:03.318+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:03.348+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:03.390+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:03.409+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:03.417+01:00 DEBUG 48211 --- [shop-api] [           main] o.s.web.servlet.DispatcherServlet        : GET "/api/orders?page=17", parameters={masked}
+2026-11-13T10:04:03.448+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.orders.OrderController          : Listing orders page=17 size=20
+2026-11-13T10:04:03.505+01:00 DEBUG 48211 --- [shop-api] [           main] o.s.web.servlet.DispatcherServlet        : GET "/api/orders?page=18", parameters={masked}
+2026-11-13T10:04:03.590+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.orders.OrderController          : Listing orders page=18 size=20
+2026-11-13T10:04:03.599+01:00 DEBUG 48211 --- [shop-api] [           main] o.s.web.servlet.DispatcherServlet        : GET "/api/orders?page=19", parameters={masked}
+2026-11-13T10:04:03.618+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.orders.OrderController          : Listing orders page=19 size=20
+2026-11-13T10:04:03.635+01:00 DEBUG 48211 --- [shop-api] [           main] o.s.web.servlet.DispatcherServlet        : GET "/api/orders?page=20", parameters={masked}
+2026-11-13T10:04:03.652+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.orders.OrderController          : Listing orders page=20 size=20
+2026-11-13T10:04:03.706+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:03.737+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:03.782+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:03.807+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:03.836+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:03.930+01:00 DEBUG 48211 --- [shop-api] [           main] o.s.web.servlet.DispatcherServlet        : GET "/api/orders?page=21", parameters={masked}
+2026-11-13T10:04:03.980+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.orders.OrderController          : Listing orders page=21 size=20
+2026-11-13T10:04:04.020+01:00 DEBUG 48211 --- [shop-api] [           main] o.s.web.servlet.DispatcherServlet        : GET "/api/orders?page=22", parameters={masked}
+2026-11-13T10:04:04.038+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.orders.OrderController          : Listing orders page=22 size=20
+2026-11-13T10:04:04.050+01:00 DEBUG 48211 --- [shop-api] [           main] o.s.web.servlet.DispatcherServlet        : GET "/api/orders?page=23", parameters={masked}
+2026-11-13T10:04:04.075+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.orders.OrderController          : Listing orders page=23 size=20
+2026-11-13T10:04:04.095+01:00 DEBUG 48211 --- [shop-api] [           main] o.s.web.servlet.DispatcherServlet        : GET "/api/orders?page=24", parameters={masked}
+2026-11-13T10:04:04.110+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.orders.OrderController          : Listing orders page=24 size=20
+2026-11-13T10:04:04.158+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:04.179+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:04.270+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:04.287+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:04.349+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:04.362+01:00 DEBUG 48211 --- [shop-api] [           main] o.s.web.servlet.DispatcherServlet        : GET "/api/orders?page=25", parameters={masked}
+2026-11-13T10:04:04.395+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.orders.OrderController          : Listing orders page=25 size=20
+2026-11-13T10:04:04.424+01:00 DEBUG 48211 --- [shop-api] [           main] o.s.web.servlet.DispatcherServlet        : GET "/api/orders?page=26", parameters={masked}
+2026-11-13T10:04:04.458+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.orders.OrderController          : Listing orders page=26 size=20
+2026-11-13T10:04:04.494+01:00 DEBUG 48211 --- [shop-api] [           main] o.s.web.servlet.DispatcherServlet        : GET "/api/orders?page=27", parameters={masked}
+2026-11-13T10:04:04.505+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.orders.OrderController          : Listing orders page=27 size=20
+2026-11-13T10:04:04.571+01:00 DEBUG 48211 --- [shop-api] [           main] o.s.web.servlet.DispatcherServlet        : GET "/api/orders?page=28", parameters={masked}
+2026-11-13T10:04:04.635+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.orders.OrderController          : Listing orders page=28 size=20
+2026-11-13T10:04:04.662+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:04.697+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:04.783+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:04.840+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:04.860+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:04.904+01:00 DEBUG 48211 --- [shop-api] [           main] o.s.web.servlet.DispatcherServlet        : GET "/api/orders?page=29", parameters={masked}
+2026-11-13T10:04:04.915+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.orders.OrderController          : Listing orders page=29 size=20
+2026-11-13T10:04:04.979+01:00 DEBUG 48211 --- [shop-api] [           main] o.s.web.servlet.DispatcherServlet        : GET "/api/orders?page=30", parameters={masked}
+2026-11-13T10:04:04.993+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.orders.OrderController          : Listing orders page=30 size=20
+2026-11-13T10:04:05.076+01:00 DEBUG 48211 --- [shop-api] [           main] o.s.web.servlet.DispatcherServlet        : GET "/api/orders?page=31", parameters={masked}
+2026-11-13T10:04:05.172+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.orders.OrderController          : Listing orders page=31 size=20
+2026-11-13T10:04:05.206+01:00 DEBUG 48211 --- [shop-api] [           main] o.s.web.servlet.DispatcherServlet        : GET "/api/orders?page=32", parameters={masked}
+2026-11-13T10:04:05.280+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.orders.OrderController          : Listing orders page=32 size=20
+2026-11-13T10:04:05.294+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:05.372+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:05.456+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:05.471+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:05.525+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:05.539+01:00 DEBUG 48211 --- [shop-api] [           main] o.s.web.servlet.DispatcherServlet        : GET "/api/orders?page=33", parameters={masked}
+2026-11-13T10:04:05.590+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.orders.OrderController          : Listing orders page=33 size=20
+2026-11-13T10:04:05.670+01:00 DEBUG 48211 --- [shop-api] [           main] o.s.web.servlet.DispatcherServlet        : GET "/api/orders?page=34", parameters={masked}
+2026-11-13T10:04:05.695+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.orders.OrderController          : Listing orders page=34 size=20
+2026-11-13T10:04:05.704+01:00 DEBUG 48211 --- [shop-api] [           main] o.s.web.servlet.DispatcherServlet        : GET "/api/orders?page=35", parameters={masked}
+2026-11-13T10:04:05.779+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.orders.OrderController          : Listing orders page=35 size=20
+2026-11-13T10:04:05.867+01:00 DEBUG 48211 --- [shop-api] [           main] o.s.web.servlet.DispatcherServlet        : GET "/api/orders?page=36", parameters={masked}
+2026-11-13T10:04:05.955+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.orders.OrderController          : Listing orders page=36 size=20
+2026-11-13T10:04:05.990+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:06.012+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:06.038+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:06.063+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:06.087+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:06.102+01:00 DEBUG 48211 --- [shop-api] [           main] o.s.web.servlet.DispatcherServlet        : GET "/api/orders?page=37", parameters={masked}
+2026-11-13T10:04:06.180+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.orders.OrderController          : Listing orders page=37 size=20
+2026-11-13T10:04:06.230+01:00 DEBUG 48211 --- [shop-api] [           main] o.s.web.servlet.DispatcherServlet        : GET "/api/orders?page=38", parameters={masked}
+2026-11-13T10:04:06.253+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.orders.OrderController          : Listing orders page=38 size=20
+2026-11-13T10:04:06.324+01:00 DEBUG 48211 --- [shop-api] [           main] o.s.web.servlet.DispatcherServlet        : GET "/api/orders?page=39", parameters={masked}
+2026-11-13T10:04:06.363+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.orders.OrderController          : Listing orders page=39 size=20
+2026-11-13T10:04:06.456+01:00 DEBUG 48211 --- [shop-api] [           main] o.s.web.servlet.DispatcherServlet        : GET "/api/orders?page=40", parameters={masked}
+2026-11-13T10:04:06.475+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.orders.OrderController          : Listing orders page=40 size=20
+2026-11-13T10:04:06.568+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:06.626+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:06.714+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:06.745+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:06.783+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:06.864+01:00 DEBUG 48211 --- [shop-api] [           main] o.s.web.servlet.DispatcherServlet        : GET "/api/orders?page=41", parameters={masked}
+2026-11-13T10:04:06.888+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.orders.OrderController          : Listing orders page=41 size=20
+2026-11-13T10:04:06.972+01:00 ERROR 48211 --- [shop-api] [           main] c.e.shop.orders.OrderService             : Could not load order 9913
+jakarta.persistence.EntityNotFoundException: Unable to find com.example.shop.orders.Order with id 9913
+	at org.hibernate.internal.SessionImpl.frame0(SessionImpl.java:900)
+	at org.hibernate.internal.SessionImpl.frame1(SessionImpl.java:901)
+	at org.hibernate.internal.SessionImpl.frame2(SessionImpl.java:902)
+	at org.hibernate.internal.SessionImpl.frame3(SessionImpl.java:903)
+	at org.hibernate.internal.SessionImpl.frame4(SessionImpl.java:904)
+	at org.hibernate.internal.SessionImpl.frame5(SessionImpl.java:905)
+	at org.hibernate.internal.SessionImpl.frame6(SessionImpl.java:906)
+	at org.hibernate.internal.SessionImpl.frame7(SessionImpl.java:907)
+	at org.hibernate.internal.SessionImpl.frame8(SessionImpl.java:908)
+	at org.hibernate.internal.SessionImpl.frame9(SessionImpl.java:909)
+	at org.hibernate.internal.SessionImpl.frame10(SessionImpl.java:910)
+	at org.hibernate.internal.SessionImpl.frame11(SessionImpl.java:911)
+	at org.hibernate.internal.SessionImpl.frame12(SessionImpl.java:912)
+	at org.hibernate.internal.SessionImpl.frame13(SessionImpl.java:913)
+	at org.hibernate.internal.SessionImpl.frame14(SessionImpl.java:914)
+	at org.hibernate.internal.SessionImpl.frame15(SessionImpl.java:915)
+	at org.hibernate.internal.SessionImpl.frame16(SessionImpl.java:916)
+	at org.hibernate.internal.SessionImpl.frame17(SessionImpl.java:917)
+	at org.hibernate.internal.SessionImpl.frame18(SessionImpl.java:918)
+	at org.hibernate.internal.SessionImpl.frame19(SessionImpl.java:919)
+	at org.hibernate.internal.SessionImpl.frame20(SessionImpl.java:920)
+	at org.hibernate.internal.SessionImpl.frame21(SessionImpl.java:921)
+2026-11-13T10:04:07.048+01:00 DEBUG 48211 --- [shop-api] [           main] o.s.web.servlet.DispatcherServlet        : GET "/api/orders?page=42", parameters={masked}
+2026-11-13T10:04:07.080+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.orders.OrderController          : Listing orders page=42 size=20
+2026-11-13T10:04:07.119+01:00 DEBUG 48211 --- [shop-api] [           main] o.s.web.servlet.DispatcherServlet        : GET "/api/orders?page=43", parameters={masked}
+2026-11-13T10:04:07.193+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.orders.OrderController          : Listing orders page=43 size=20
+2026-11-13T10:04:07.247+01:00 DEBUG 48211 --- [shop-api] [           main] o.s.web.servlet.DispatcherServlet        : GET "/api/orders?page=44", parameters={masked}
+2026-11-13T10:04:07.260+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.orders.OrderController          : Listing orders page=44 size=20
+2026-11-13T10:04:07.353+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:07.429+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:07.439+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:07.457+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:07.514+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:07.526+01:00 DEBUG 48211 --- [shop-api] [           main] o.s.web.servlet.DispatcherServlet        : GET "/api/orders?page=45", parameters={masked}
+2026-11-13T10:04:07.539+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.orders.OrderController          : Listing orders page=45 size=20
+2026-11-13T10:04:07.585+01:00 DEBUG 48211 --- [shop-api] [           main] o.s.web.servlet.DispatcherServlet        : GET "/api/orders?page=46", parameters={masked}
+2026-11-13T10:04:07.596+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.orders.OrderController          : Listing orders page=46 size=20
+2026-11-13T10:04:07.627+01:00 DEBUG 48211 --- [shop-api] [           main] o.s.web.servlet.DispatcherServlet        : GET "/api/orders?page=47", parameters={masked}
+2026-11-13T10:04:07.685+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.orders.OrderController          : Listing orders page=47 size=20
+2026-11-13T10:04:07.763+01:00 DEBUG 48211 --- [shop-api] [           main] o.s.web.servlet.DispatcherServlet        : GET "/api/orders?page=48", parameters={masked}
+2026-11-13T10:04:07.810+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.orders.OrderController          : Listing orders page=48 size=20
+2026-11-13T10:04:07.870+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:07.901+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:07.961+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:07.995+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:08.040+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:08.090+01:00 DEBUG 48211 --- [shop-api] [           main] o.s.web.servlet.DispatcherServlet        : GET "/api/orders?page=49", parameters={masked}
+2026-11-13T10:04:08.144+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.orders.OrderController          : Listing orders page=49 size=20
+2026-11-13T10:04:08.175+01:00 DEBUG 48211 --- [shop-api] [           main] o.s.web.servlet.DispatcherServlet        : GET "/api/orders?page=50", parameters={masked}
+2026-11-13T10:04:08.202+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.orders.OrderController          : Listing orders page=50 size=20
+2026-11-13T10:04:08.254+01:00 DEBUG 48211 --- [shop-api] [           main] o.s.web.servlet.DispatcherServlet        : GET "/api/orders?page=51", parameters={masked}
+2026-11-13T10:04:08.350+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.orders.OrderController          : Listing orders page=51 size=20
+2026-11-13T10:04:08.412+01:00 DEBUG 48211 --- [shop-api] [           main] o.s.web.servlet.DispatcherServlet        : GET "/api/orders?page=52", parameters={masked}
+2026-11-13T10:04:08.444+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.orders.OrderController          : Listing orders page=52 size=20
+2026-11-13T10:04:08.503+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:08.563+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:08.585+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:08.596+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:08.668+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:08.693+01:00 DEBUG 48211 --- [shop-api] [           main] o.s.web.servlet.DispatcherServlet        : GET "/api/orders?page=53", parameters={masked}
+2026-11-13T10:04:08.725+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.orders.OrderController          : Listing orders page=53 size=20
+2026-11-13T10:04:08.781+01:00 DEBUG 48211 --- [shop-api] [           main] o.s.web.servlet.DispatcherServlet        : GET "/api/orders?page=54", parameters={masked}
+2026-11-13T10:04:08.793+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.orders.OrderController          : Listing orders page=54 size=20
+2026-11-13T10:04:08.884+01:00 DEBUG 48211 --- [shop-api] [           main] o.s.web.servlet.DispatcherServlet        : GET "/api/orders?page=55", parameters={masked}
+2026-11-13T10:04:08.911+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.orders.OrderController          : Listing orders page=55 size=20
+2026-11-13T10:04:08.950+01:00 DEBUG 48211 --- [shop-api] [           main] o.s.web.servlet.DispatcherServlet        : GET "/api/orders?page=56", parameters={masked}
+2026-11-13T10:04:09.011+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.orders.OrderController          : Listing orders page=56 size=20
+2026-11-13T10:04:09.105+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:09.179+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:09.250+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:09.334+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:09.341+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.health.Heartbeat                : heartbeat ok
+2026-11-13T10:04:09.360+01:00 DEBUG 48211 --- [shop-api] [           main] o.s.web.servlet.DispatcherServlet        : GET "/api/orders?page=57", parameters={masked}
+2026-11-13T10:04:09.375+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.orders.OrderController          : Listing orders page=57 size=20
+2026-11-13T10:04:09.440+01:00 DEBUG 48211 --- [shop-api] [           main] o.s.web.servlet.DispatcherServlet        : GET "/api/orders?page=58", parameters={masked}
+2026-11-13T10:04:09.454+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.orders.OrderController          : Listing orders page=58 size=20
+2026-11-13T10:04:09.493+01:00 DEBUG 48211 --- [shop-api] [           main] o.s.web.servlet.DispatcherServlet        : GET "/api/orders?page=59", parameters={masked}
+2026-11-13T10:04:09.512+01:00  INFO 48211 --- [shop-api] [           main] c.e.shop.orders.OrderController          : Listing orders page=59 size=20

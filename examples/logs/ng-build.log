@@ -1,0 +1,57 @@
+❯ Building...
+✔ Building...
+Initial chunk files   | Names                    |  Raw size | Estimated transfer size
+main-TR5WYWRE.js      | main                     | 412.31 kB |                98.12 kB
+chunk-BGJ7XWLH.js     | -                        | 188.77 kB |                54.02 kB
+polyfills-D433PJ3B.js | polyfills                |  34.58 kB |                11.33 kB
+styles-Y62DLVBJ.css   | styles                   |  22.90 kB |                 4.81 kB
+
+                      | Initial total            | 658.56 kB |               168.28 kB
+
+Lazy chunk files      | Names                    |  Raw size | Estimated transfer size
+chunk-ZJRATSVX.js     | dashboard-component      |  34.30 kB |                10.09 kB
+chunk-2G3N5E3J.js     | dashboard-routes         |  55.22 kB |                16.24 kB
+chunk-QAE6HKUX.js     | orders-component         |   5.06 kB |                 1.49 kB
+chunk-2UUCJC57.js     | orders-routes            |  39.08 kB |                11.49 kB
+chunk-2GNCAELS.js     | order-detail-component   |  18.35 kB |                 5.40 kB
+chunk-NMLUNAYN.js     | order-detail-routes      |  63.65 kB |                18.72 kB
+chunk-FWRYUQNH.js     | customers-component      |  53.78 kB |                15.82 kB
+chunk-KSJ72TC6.js     | customers-routes         |   4.68 kB |                 1.38 kB
+chunk-TDC2WPZV.js     | customer-form-component  |  39.09 kB |                11.50 kB
+chunk-LDPC5LXR.js     | customer-form-routes     |  56.02 kB |                16.48 kB
+chunk-CSP6A66U.js     | invoices-component       |   8.07 kB |                 2.37 kB
+chunk-RPRGGCK7.js     | invoices-routes          |  41.27 kB |                12.14 kB
+chunk-GXJX4HBS.js     | settings-component       |  42.06 kB |                12.37 kB
+chunk-VHY6FAHF.js     | settings-routes          |  50.05 kB |                14.72 kB
+chunk-HZHBFLB2.js     | profile-component        |  31.08 kB |                 9.14 kB
+chunk-4CXFZKMS.js     | profile-routes           |   4.56 kB |                 1.34 kB
+chunk-WXWNKUZ5.js     | reports-component        |  29.60 kB |                 8.71 kB
+chunk-BC4ST423.js     | reports-routes           |  27.54 kB |                 8.10 kB
+chunk-BMNBQWU3.js     | admin-component          |  56.00 kB |                16.47 kB
+chunk-VA2SKEFA.js     | admin-routes             |  44.48 kB |                13.08 kB
+chunk-XCEWDFAE.js     | login-component          |  15.14 kB |                 4.45 kB
+chunk-YLMWMU2V.js     | login-routes             |  54.63 kB |                16.07 kB
+chunk-ABBLRFYW.js     | signup-component         |  28.55 kB |                 8.40 kB
+chunk-CJNXEV3P.js     | signup-routes            |  27.39 kB |                 8.06 kB
+chunk-DWD7RYKT.js     | catalog-component        |  56.75 kB |                16.69 kB
+chunk-6CBRKLFU.js     | catalog-routes           |  46.30 kB |                13.62 kB
+chunk-HTNHPPDV.js     | product-detail-component |  14.52 kB |                 4.27 kB
+chunk-2B33YVMC.js     | product-detail-routes    |  47.92 kB |                14.09 kB
+chunk-U7HVN62U.js     | cart-component           |  58.29 kB |                17.14 kB
+chunk-V7BEUC5H.js     | cart-routes              |   7.65 kB |                 2.25 kB
+chunk-RWSGFUTU.js     | checkout-component       |  43.70 kB |                12.85 kB
+chunk-X56E6F7E.js     | checkout-routes          |  48.89 kB |                14.38 kB
+chunk-MHAKS5KL.js     | help-component           |  55.31 kB |                16.27 kB
+chunk-NKBNHXY5.js     | help-routes              |  22.60 kB |                 6.65 kB
+chunk-JJH3FH7H.js     | notifications-component  |  15.89 kB |                 4.67 kB
+chunk-3ULT6HWD.js     | notifications-routes     |  27.35 kB |                 8.04 kB
+chunk-TA2DF24C.js     | search-component         |  50.04 kB |                14.72 kB
+chunk-LVULLPD5.js     | search-routes            |  62.76 kB |                18.46 kB
+chunk-BTKFYLUY.js     | audit-log-component      |  52.53 kB |                15.45 kB
+chunk-V57Q4EBK.js     | audit-log-routes         |  55.68 kB |                16.38 kB
+
+Application bundle generation complete. [8.412 seconds]
+
+▲ [WARNING] bundle initial exceeded maximum budget. Budget 500.00 kB was not met by 158.56 kB with a total of 658.56 kB.
+
+Output location: /work/shop/frontend/dist/shop
