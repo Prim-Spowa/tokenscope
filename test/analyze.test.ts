@@ -17,7 +17,8 @@ test('estimateTokens : règle caractères / ratio, arrondie au supérieur', () =
 });
 
 test('encodeProjectPath reproduit le nommage des dossiers de Claude Code', () => {
-  assert.equal(encodeProjectPath('/home/ali/dev/shop_api'), '-home-ali-dev-shop-api');
+  // Sous Windows, le chemin est résolu avec sa lettre de lecteur : "D:\\home\\…" devient "D--home-…".
+  assert.match(encodeProjectPath('/home/ali/dev/shop_api'), /^(?:[A-Za-z]-)?-home-ali-dev-shop-api$/);
 });
 
 test('parseSession relie chaque tool_use à son tool_result', () => {
