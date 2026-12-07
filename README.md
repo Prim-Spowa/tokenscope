@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.svg" alt="Logo tokenscope" width="96" height="96">
+</p>
+
 # TokenScope
 
 [![CI](https://github.com/Prim-Spowa/tokenscope/actions/workflows/ci.yml/badge.svg)](https://github.com/Prim-Spowa/tokenscope/actions/workflows/ci.yml)
